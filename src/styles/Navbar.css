@@ -21,30 +21,11 @@
     z-index: 1000;
     box-sizing: border-box;
 
-    /* Foggy glass background */
-    /* background: rgba(20, 20, 28, 0.38); */
-
-    /* backdrop-filter: blur(30px) saturate(150%); */
-    /* -webkit-backdrop-filter: blur(30px) saturate(150%); */
-
-    /* border-bottom: 1px solid rgba(255, 255, 255, 0.15); */
-
-     background: rgba(20, 20, 28, 0.38);
-    -webkit-backdrop-filter: blur(30px) saturate(150%);
-    backdrop-filter: blur(30px) saturate(150%);
-
-    /* box-shadow:
-        0 8px 32px rgba(0, 0, 0, 0.20),
-        inset 0 1px 0 rgba(255, 255, 255, 0.08); */
+    border-bottom: 1px solid rgba(235, 232, 232, 0.20);
 }
 
-
-/* =========================================
-   GLASS LIGHT EFFECT
-========================================= */
-
 .navbar::before {
-    content: "";
+    content: none;
 
     position: absolute;
     inset: 0;

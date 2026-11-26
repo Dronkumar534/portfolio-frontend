@@ -17,3 +17,34 @@ body {
   margin: 40px auto;
   margin-top: 50px;
 }
+
+
+/* body {
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  background: #000707;
+  scroll-behavior: smooth;
+  cursor: default;
+  overflow-x: hidden;
+  color: white;
+}
+
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.55),
+      rgba(0, 0, 0, 0.72)
+    ),
+    url("/BackgroundImage.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+} */
